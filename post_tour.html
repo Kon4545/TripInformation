@@ -240,26 +240,19 @@
   </div>
 </section>
 
-<!-- ① 写真ギャラリーセクション -->
-<section class="pt-section pt-photos-section" id="photosSection" style="display:none">
+<!-- ① アンケートセクション -->
+<section class="pt-section" id="surveySection" style="display:none">
   <div class="container">
     <div class="section-head">
       <div class="section-divider"></div>
-      <p class="section-eyebrow">PHOTO GALLERY</p>
-      <h2 class="section-title"><i class="fa-solid fa-camera-retro"></i> <span data-i18n="photos.title">ツアーフォトギャラリー</span></h2>
-      <p class="section-subtitle" data-i18n="photos.subtitle">スタッフが撮影したツアーの思い出をお楽しみください</p>
+      <p class="section-eyebrow">QUESTIONNAIRE</p>
+      <h2 class="section-title"><i class="fa-solid fa-clipboard-list"></i> <span data-i18n="survey.title">アンケート・口コミ</span></h2>
+      <p class="section-subtitle" data-i18n="survey.subtitle">ご感想・評価をお聞かせください</p>
     </div>
-    <!-- アルバムリンクボタン -->
-    <div id="albumLinkWrap" style="display:none;margin-bottom:32px;text-align:center">
-      <a id="albumLinkBtn" href="#" target="_blank" rel="noopener noreferrer" class="pt-album-btn">
-        <i class="fa-brands fa-google-drive"></i>&ensp;<span data-i18n="photos.albumBtn">写真アルバムを見る</span>
-      </a>
-      <p id="albumNoteLine" style="margin-top:16px;font-size:.8rem;color:var(--text-sub)">
-        <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.7rem"></i>&ensp;<span data-i18n="photos.albumNote">Googleドライブ / Googleフォトのアルバムが別タブで開きます</span>
-      </p>
-      <div id="albumExpiryText" style="display:none;margin:16px auto 0;max-width:460px;padding:16px 16px;background:#FFF4E5;border:2px solid #E8A33D;border-radius:12px;color:#7A4A00;font-size:.92rem;font-weight:700;line-height:1.6"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:center">
+      <div class="survey-card" id="surveyCard" style="flex:1;min-width:280px;max-width:540px"></div>
+      <div class="survey-card" id="gmapReviewCard" style="flex:1;min-width:280px;max-width:540px;display:none"></div>
     </div>
-    <div class="pt-photo-grid" id="photoGrid"></div>
   </div>
 </section>
 
@@ -280,19 +273,26 @@
   </div>
 </section>
 
-<!-- ③ アンケートセクション -->
-<section class="pt-section" id="surveySection" style="display:none">
+<!-- ③ 写真ギャラリーセクション -->
+<section class="pt-section pt-photos-section" id="photosSection" style="display:none">
   <div class="container">
     <div class="section-head">
       <div class="section-divider"></div>
-      <p class="section-eyebrow">QUESTIONNAIRE</p>
-      <h2 class="section-title"><i class="fa-solid fa-clipboard-list"></i> <span data-i18n="survey.title">アンケート・口コミ</span></h2>
-      <p class="section-subtitle" data-i18n="survey.subtitle">ご感想・評価をお聞かせください</p>
+      <p class="section-eyebrow">PHOTO GALLERY</p>
+      <h2 class="section-title"><i class="fa-solid fa-camera-retro"></i> <span data-i18n="photos.title">ツアーフォトギャラリー</span></h2>
+      <p class="section-subtitle" data-i18n="photos.subtitle">スタッフが撮影したツアーの思い出をお楽しみください</p>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:center">
-      <div class="survey-card" id="surveyCard" style="flex:1;min-width:280px;max-width:540px"></div>
-      <div class="survey-card" id="gmapReviewCard" style="flex:1;min-width:280px;max-width:540px;display:none"></div>
+    <!-- アルバムリンクボタン -->
+    <div id="albumLinkWrap" style="display:none;margin-bottom:32px;text-align:center">
+      <a id="albumLinkBtn" href="#" target="_blank" rel="noopener noreferrer" class="pt-album-btn">
+        <i class="fa-brands fa-google-drive"></i>&ensp;<span data-i18n="photos.albumBtn">写真アルバムを見る</span>
+      </a>
+      <p id="albumNoteLine" style="margin-top:16px;font-size:.8rem;color:var(--text-sub)">
+        <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.7rem"></i>&ensp;<span data-i18n="photos.albumNote">Googleドライブ / Googleフォトのアルバムが別タブで開きます</span>
+      </p>
+      <div id="albumExpiryText" style="display:none;margin:16px auto 0;max-width:460px;padding:16px 16px;background:#FFF4E5;border:2px solid #E8A33D;border-radius:12px;color:#7A4A00;font-size:.92rem;font-weight:700;line-height:1.6"></div>
     </div>
+    <div class="pt-photo-grid" id="photoGrid"></div>
   </div>
 </section>
 
